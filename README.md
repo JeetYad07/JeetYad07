@@ -1,25 +1,68 @@
-## Hi there, I'm Jeet Bahadur! 👋
+# Hi there, I'm Jeet Bahadur 👋
 
-### About Me
-- 👨‍💻 I'm a Software Development Engineer at MSG Global Solution.
-- 🌐 Currently, I'm based in Bengaluru.
-- 📅 With 3.10 years of professional experience in software development.
+Frontend Engineer with 3+ years of experience building scalable and high-performance web applications using React, TypeScript, and modern frontend technologies.
 
-### My Expertise
-- 💡 I specialize in building scalable projects with a focus on performance and user experience.
-- 🚀 Actively involved in projects that serve a user base of over 1000+ users, ensuring a seamless and responsive experience.
+## 🚀 About Me
 
-### Tech Stack
-- 💻 Proficient in Javascript,HTML5,CSS3,Java,SSIS,SSRS,RestAPI,Microservices.
-- 🛠️ Experienced in Reactjs,Redux,Nodejs.
+* 👨‍💻 Frontend Engineer at MSG Global Solutions
+* 🌍 Based in Bengaluru, India
+* ⚡ Passionate about scalable frontend architecture, performance optimization, and clean UI engineering
+* 🔧 Experienced in building enterprise applications used by 2000+ active users
+* 🤝 Enjoy collaborating across frontend, backend, and DevOps teams
 
-### Connect with Me
-- 📧 Feel free to reach out to me via email at jeetb.yadav11@gmail.com.
-- 🔗 Connect with me on [Jeet Bahadur]([[https://www.linkedin.com/in/jeetbahadur/](https://www.linkedin.com/in/jeet-y-41a073175/](https://www.linkedin.com/in/jeet-y-41a073175/))).
+## 🛠️ Tech Stack
 
-### Let's Collaborate!
-- 🤝 Open to collaboration and always excited to work on new projects.
-- 💬 Let's discuss ideas and build something awesome together!
+### Frontend
 
-Thanks for stopping by! 😊
+* React.js
+* TypeScript
+* JavaScript (ES6+)
+* Redux Toolkit
+* React Query
+* HTML5
+* CSS3
+* Tailwind CSS
+* Material UI
 
+### Backend & APIs
+
+* Node.js
+* Express.js
+* Java
+* Quarkus
+* REST APIs
+* PostgreSQL
+
+### Tools & DevOps
+
+* Git
+* GitHub Actions
+* Docker
+* CI/CD
+* AWS
+* Webpack
+* Vite
+
+## 💡 What I’m Currently Focused On
+
+* Frontend performance optimization
+* Scalable React architecture
+* Advanced JavaScript & TypeScript
+* Frontend system design
+* Building production-grade side projects
+
+## 📌 Featured Projects
+
+### Workflow Automation Builder
+
+Built a scalable workflow automation platform using React Flow, Redux, and TypeScript with drag-and-drop workflows, dynamic node configuration, and undo/redo support.
+
+## 📫 Connect With Me
+
+* 📧 Email: [jeetb.yadav11@gmail.com](mailto:jeetb.yadav11@gmail.com)
+* 💼 LinkedIn: https://www.linkedin.com/in/jeet-y-41a073175/
+* 🖥️ GitHub: https://github.com/JeetYad07
+
+---
+
+Always open to collaborating on interesting frontend and product engineering projects.
