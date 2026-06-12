@@ -1,6 +1,6 @@
 # Hi there, I'm Jeet Bahadur 👋
 
-Frontend Engineer with 3+ years of experience building scalable and high-performance web applications using React, TypeScript, and modern frontend technologies.
+Frontend Engineer with 4+ years of experience building scalable and high-performance web applications using React, TypeScript, and modern frontend technologies.
 
 ## 🚀 About Me
 
