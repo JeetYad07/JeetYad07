@@ -1,68 +1,50 @@
-# Hi there, I'm Jeet Bahadur 👋
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/hero-dark-mobile.svg">
+  <source media="(max-width: 600px)" srcset="assets/hero-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" width="100%" alt="Jeet Bahadur. I build the data-heavy React interfaces that enterprise teams work in all day. Results: bidding platform at CGI, 90% less manual effort. Timesheet automation at CGI, 80% less manual processing. Monitoring automation at CGI, 60% less manual intervention. Data tables with 50k+ rows at msg, 35% faster to load.">
+</picture>
 
-Frontend Engineer with 4+ years of experience building scalable and high-performance web applications using React, TypeScript, and modern frontend technologies.
+I'm a frontend engineer in Bengaluru with 4.5 years of React and TypeScript, and enough Node.js and PostgreSQL to take a feature from the database to the screen.
 
-## 🚀 About Me
+[LinkedIn](https://www.linkedin.com/in/jeet-b-yadav-41a073175/) · [Email](mailto:jeetb.yadav11@gmail.com)
 
-* 👨‍💻 Frontend Engineer at MSG Global Solutions
-* 🌍 Based in Bengaluru, India
-* ⚡ Passionate about scalable frontend architecture, performance optimization, and clean UI engineering
-* 🔧 Experienced in building enterprise applications used by 2000+ active users
-* 🤝 Enjoy collaborating across frontend, backend, and DevOps teams
+## At work
 
-## 🛠️ Tech Stack
+**msg global solutions**, for Mercedes-Benz · Mar 2025 to now
 
-### Frontend
+- Build enterprise apps in a micro-frontend monorepo, including the shared table components (sorting, column pinning, sticky headers) that teams reuse across modules.
+- Built parts of an AI code-generation platform that runs on 7 custom agents. Generated code has to pass schema validation, type checks, linting and tests before a developer reviews it.
 
-* React.js
-* TypeScript
-* JavaScript (ES6+)
-* Redux Toolkit
-* React Query
-* HTML5
-* CSS3
-* Tailwind CSS
-* Material UI
+**CGI** · Jun 2022 to Mar 2025
 
-### Backend & APIs
+- Built a bidding platform for 1,000+ active users, from the React UI to the Node.js APIs.
+- Built a corporate calendar dashboard that reached 500+ users in its first two months.
 
-* Node.js
-* Express.js
-* Java
-* Quarkus
-* REST APIs
-* PostgreSQL
+## On my own time
 
-### Tools & DevOps
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/JeetYad07/lantern-of-hollowmere"><img src="assets/lantern.jpg" width="100%" alt="Cover art for Lantern of Hollowmere: a hooded girl with a lantern and a moth in a dark forest, under falling stars"></a>
+      <h3><a href="https://github.com/JeetYad07/lantern-of-hollowmere">Lantern of Hollowmere</a></h3>
+      <p>A story-driven arcade game in eight chapters. It's one HTML file with no dependencies, and it plays with keyboard, mouse or touch.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/JeetYad07/nextjs-portfolio"><img src="assets/portfolio.jpg" width="100%" alt="Projects page of my portfolio site: a searchable table of my GitHub repositories"></a>
+      <h3><a href="https://github.com/JeetYad07/nextjs-portfolio">Portfolio</a></h3>
+      <p>Next.js 16 and TypeScript, with a rendering mode chosen for each route. The README explains every choice.</p>
+    </td>
+  </tr>
+</table>
 
-* Git
-* GitHub Actions
-* Docker
-* CI/CD
-* AWS
-* Webpack
-* Vite
+- **[secure-file-sharing](https://github.com/JeetYad07/secure-file-sharing)**: an Express and PostgreSQL API that encrypts files with AES-256, shares them through links that expire after 24 hours, and can rotate its encryption keys.
+- **[explain-error-cli](https://github.com/JeetYad07/explain-error-cli)**: paste a JavaScript, React or Node error and get the likely cause and a fix in plain English.
+- **[Workflow builder](https://github.com/JeetYad07/Workflow_builder_automation)**: a drag-and-drop workflow editor built with React Flow and Redux, with undo and redo.
 
-## 💡 What I’m Currently Focused On
+## What I work with
 
-* Frontend performance optimization
-* Scalable React architecture
-* Advanced JavaScript & TypeScript
-* Frontend system design
-* Building production-grade side projects
-
-## 📌 Featured Projects
-
-### Workflow Automation Builder
-
-Built a scalable workflow automation platform using React Flow, Redux, and TypeScript with drag-and-drop workflows, dynamic node configuration, and undo/redo support.
-
-## 📫 Connect With Me
-
-* 📧 Email: [jeetb.yadav11@gmail.com](mailto:jeetb.yadav11@gmail.com)
-* 💼 LinkedIn: https://www.linkedin.com/in/jeet-y-41a073175/
-* 🖥️ GitHub: https://github.com/JeetYad07
-
----
-
-Always open to collaborating on interesting frontend and product engineering projects.
+- **Frontend:** React, TypeScript, Next.js, Redux, TanStack Query, Material UI, Tailwind CSS
+- **Backend:** Node.js, Express, PostgreSQL, Elasticsearch
+- **Testing:** Jest, Vitest, React Testing Library
+- **Delivery:** Docker, AWS, GitHub Actions, Grafana
