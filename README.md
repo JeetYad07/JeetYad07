@@ -2,10 +2,10 @@
   <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/hero-dark-mobile.svg">
   <source media="(max-width: 600px)" srcset="assets/hero-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Jeet Bahadur. I build the data-heavy React interfaces that enterprise teams work in all day. Results: bidding platform at CGI, 90% less manual effort. Timesheet automation at CGI, 80% less manual processing. Monitoring automation at CGI, 60% less manual intervention. Data tables with 50k+ rows at msg, 35% faster to load.">
+  <img src="assets/hero-light.svg" width="100%" alt="Jeet Bahadur, full-stack developer. I build data-heavy enterprise tools, from the database to the screen. Results: bidding platform at CGI, 90% less manual effort. Timesheet automation at CGI, 80% less manual processing. Monitoring automation at CGI, 60% less manual intervention. Data tables with 50k+ rows at msg, 35% faster to load.">
 </picture>
 
-I'm a frontend engineer in Bengaluru with 4.5 years of React and TypeScript, and enough Node.js and PostgreSQL to take a feature from the database to the screen.
+I'm a full-stack developer in Bengaluru with 4.5 years of experience. I work mostly in TypeScript: React on the front end, Node.js, Express and PostgreSQL behind it.
 
 [LinkedIn](https://www.linkedin.com/in/jeet-b-yadav-41a073175/) · [Email](mailto:jeetb.yadav11@gmail.com)
 
@@ -14,12 +14,14 @@ I'm a frontend engineer in Bengaluru with 4.5 years of React and TypeScript, and
 **msg global solutions**, for Mercedes-Benz · Mar 2025 to now
 
 - Build enterprise apps in a micro-frontend monorepo, including the shared table components (sorting, column pinning, sticky headers) that teams reuse across modules.
+- Build the Node.js and Express services behind those apps, and the REST APIs they run on.
 - Built parts of an AI code-generation platform that runs on 7 custom agents. Generated code has to pass schema validation, type checks, linting and tests before a developer reviews it.
 
 **CGI** · Jun 2022 to Mar 2025
 
 - Built a bidding platform for 1,000+ active users, from the React UI to the Node.js APIs.
-- Built a corporate calendar dashboard that reached 500+ users in its first two months.
+- Built a corporate calendar dashboard on React, Node.js, PostgreSQL and Elasticsearch that reached 500+ users in its first two months.
+- Automated timesheet processing with React, Node.js and SQL, and system monitoring with Node.js and Grafana.
 
 ## On my own time
 
@@ -44,7 +46,11 @@ I'm a frontend engineer in Bengaluru with 4.5 years of React and TypeScript, and
 
 ## What I work with
 
-- **Frontend:** React, TypeScript, Next.js, Redux, TanStack Query, Material UI, Tailwind CSS
-- **Backend:** Node.js, Express, PostgreSQL, Elasticsearch
+- **Languages:** TypeScript, JavaScript, Java, SQL, HTML, CSS
+- **Frontend:** React, Next.js, Redux Toolkit, TanStack Query, React Hook Form, Material UI, Tailwind CSS
+- **Backend:** Node.js, Express, Quarkus, REST APIs, microservices
+- **Data:** PostgreSQL, Elasticsearch, Firebase
 - **Testing:** Jest, Vitest, React Testing Library
-- **Delivery:** Docker, AWS, GitHub Actions, Grafana
+- **DevOps:** Docker, AWS, GitHub Actions, CI/CD, Grafana
+- **Build tools:** Vite, Webpack
+- **AI:** LLM agents, GitHub Copilot agents, JSON Schema validation
