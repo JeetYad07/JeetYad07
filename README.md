@@ -46,9 +46,9 @@ I'm a full-stack developer in Bengaluru with 4.5 years of experience. I work mos
 
 ## What I work with
 
-- **Languages:** TypeScript, JavaScript, Java, SQL, HTML, CSS
+- **Languages:** TypeScript, JavaScript, Python, Java, SQL, HTML, CSS
 - **Frontend:** React, Next.js, Redux Toolkit, TanStack Query, React Hook Form, Material UI, Tailwind CSS
-- **Backend:** Node.js, Express, Quarkus, REST APIs, microservices
+- **Backend:** Node.js, Express, FastAPI, Quarkus, REST APIs, microservices
 - **Data:** PostgreSQL, Elasticsearch, Firebase
 - **Testing:** Jest, Vitest, React Testing Library
 - **DevOps:** Docker, AWS, GitHub Actions, CI/CD, Grafana
